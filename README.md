@@ -1,12 +1,7 @@
 # AUCIS recruitment
 
-Live site: https://aucis-recruitment.vercel.app
-
-Private source: https://github.com/tayyab602/aucis-recruitment
-
-Production is connected to Vercel through the private GitHub repository. Recruitment launched 2026-09-17T03:56:49.777Z and closes 2026-09-24T03:56:49.777Z. These dates are enforced by the production environment configuration.
-
-A light-first, responsive recruitment site for Air University Computing and Innovation Society, AU Aerospace and Aviation Campus, Kamra. Includes a Computer Science department field and CS, DS, AI, CYS, CYS Forensic, and SE program choices, dark mode, eight application choices (seven teams plus general membership), three-step applications, duplicate protection, and private PDF/XLSX exports.
+## Live Site
+import Project to Vercel and Boom its ready!
 
 ## Local preview
 
@@ -17,9 +12,9 @@ Requires Node 22.13+ (Node 24 recommended).
 
 Open http://127.0.0.1:5173. Local submissions are stored in `.data/aucis.sqlite`, which is excluded from Git. Local administrator credentials are generated in `.data/local-admin.json`; read this file locally to sign in. Hold the AUCIS footer text for three seconds (mouse, touch, or Enter/Space) to open the administrator dialog.
 
-## Production on Vercel through private GitHub
+## Production on Vercel through GitHub
 
-1. Create a private repository named `aucis-recruitment` under `tayyab602` and push this project.
+1. Create a Vercel account.
 2. Import the repository into Vercel. Build command: `npm run build`; output: `dist`; Node: 24.x. The `/api` server function is included.
 3. Attach a Neon Postgres database through Vercel Storage and set `DATABASE_URL` on the Vercel project. Tables are initialized by the application. Production never falls back to local storage.
 4. Set `ADMIN_PASSWORD` to a strong unique password and `SESSION_SECRET` to a random value of at least 32 bytes. Neither belongs in Git or frontend variables.
