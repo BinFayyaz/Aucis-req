@@ -1,0 +1,9 @@
+.data
+.vercel-user
+.env*
+.npm-cache
+.preview
+test-results
+playwright-report
+tests
+server/github-setup.mjs

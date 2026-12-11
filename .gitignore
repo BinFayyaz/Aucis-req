@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.data/
+.vercel/
+test-results/
+playwright-report/
+*.log
+.npm-cache/
+.preview/
+.vercel-user/
+.vercel
+.env*
